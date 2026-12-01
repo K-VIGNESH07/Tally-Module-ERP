@@ -1,0 +1,25 @@
+# Environments
+.env
+*.local
+
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Databases & Backups
+*.db
+*.db-shm
+*.db-wal
+backend/data/
+backend/backups/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
